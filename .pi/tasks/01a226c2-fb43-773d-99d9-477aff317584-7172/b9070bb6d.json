@@ -1,0 +1,31 @@
+{
+  "id": "b9070bb6d",
+  "name": "Clean mistaken standalone files",
+  "command": "python D:\\Dev\\tools\\maiseat\\.pi\\cleanup-standalone.py",
+  "description": "Back up remaining wrong local-app artifacts, remove only their explicit allowlist; leave resources and WXT source untouched.",
+  "status": "completed",
+  "outputPath": ".pi\\tasks\\01a226c2-fb43-773d-99d9-477aff317584-7172\\b9070bb6d.output",
+  "cwd": "D:\\Dev\\tools\\maiseat",
+  "startTime": 1795967956663,
+  "endTime": 1795967957673,
+  "exitCode": 0,
+  "signal": null,
+  "pid": 24960,
+  "bytesWritten": 281,
+  "isAgent": false,
+  "surviveReload": false,
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 180,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\Windows\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

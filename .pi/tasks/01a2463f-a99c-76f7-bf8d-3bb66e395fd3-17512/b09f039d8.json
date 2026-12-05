@@ -1,0 +1,31 @@
+{
+  "id": "b09f039d8",
+  "name": "Verify profile session fix",
+  "command": "cd /d D:\\Dev\\tools\\maiseat\\extension && call pnpm typecheck && call pnpm test && call pnpm zip",
+  "description": "Typecheck, synthetic mocked-fetch Node regressions and production ZIP for Maiseat Desk 0.3.4. No browser or live API requests.",
+  "status": "completed",
+  "outputPath": ".pi\\tasks\\01a2463f-a99c-76f7-bf8d-3bb66e395fd3-17512\\b09f039d8.output",
+  "cwd": "D:\\Dev\\tools\\maiseat",
+  "startTime": 1796481230700,
+  "endTime": 1796481240319,
+  "exitCode": 0,
+  "signal": null,
+  "pid": 22716,
+  "bytesWritten": 2154,
+  "isAgent": false,
+  "surviveReload": false,
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 180,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\Windows\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

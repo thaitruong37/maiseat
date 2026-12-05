@@ -1,0 +1,6 @@
+
+> maiseat-desk@0.1.0 start
+> tsx server/index.ts --production
+
+Maiseat Desk: http://127.0.0.1:4317
+Chi nghe loopback. Khong chia se SID/HAR; khong tat app khi dang tao don.

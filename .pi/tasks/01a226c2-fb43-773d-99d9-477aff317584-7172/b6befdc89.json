@@ -1,0 +1,31 @@
+{
+  "id": "b6befdc89",
+  "name": "Final app verification",
+  "command": "npm run check && npx tsx scripts/verify-har.ts && npm run test:e2e",
+  "description": "Verify journal failure fix, fresh performance guards, production build, HAR codecs and full Chromium suite",
+  "status": "completed",
+  "outputPath": ".pi\\tasks\\01a226c2-fb43-773d-99d9-477aff317584-7172\\b6befdc89.output",
+  "cwd": "D:\\Dev\\tools\\maiseat",
+  "startTime": 1795949864858,
+  "endTime": 1795949891706,
+  "exitCode": 0,
+  "signal": null,
+  "pid": 26196,
+  "bytesWritten": 1748,
+  "isAgent": false,
+  "surviveReload": false,
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 300,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\Windows\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

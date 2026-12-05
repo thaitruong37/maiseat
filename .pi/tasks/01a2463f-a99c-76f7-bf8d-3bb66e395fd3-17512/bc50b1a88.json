@@ -1,0 +1,31 @@
+{
+  "id": "bc50b1a88",
+  "name": "Verify event state UI",
+  "command": "cd /d D:\\Dev\\tools\\maiseat\\extension && call pnpm typecheck && call pnpm test && call pnpm zip",
+  "description": "Typecheck, pure Node state/cache unit tests and production ZIP for Maiseat Desk 0.3.5. No UI/browser tests or live API.",
+  "status": "completed",
+  "outputPath": ".pi\\tasks\\01a2463f-a99c-76f7-bf8d-3bb66e395fd3-17512\\bc50b1a88.output",
+  "cwd": "D:\\Dev\\tools\\maiseat",
+  "startTime": 1796485272900,
+  "endTime": 1796485283011,
+  "exitCode": 0,
+  "signal": null,
+  "pid": 12188,
+  "bytesWritten": 2148,
+  "isAgent": false,
+  "surviveReload": false,
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 180,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\Windows\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

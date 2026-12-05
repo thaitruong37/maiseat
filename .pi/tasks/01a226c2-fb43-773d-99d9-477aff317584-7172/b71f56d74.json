@@ -1,0 +1,31 @@
+{
+  "id": "b71f56d74",
+  "name": "Package final WXT sources",
+  "command": "cd /d D:\\Dev\\tools\\maiseat\\extension && pnpm typecheck && pnpm zip",
+  "description": "Recompile/package after final stop-signal guard and service-worker sender compatibility fixes. Static checks only, no tests/browser/API calls.",
+  "status": "completed",
+  "outputPath": ".pi\\tasks\\01a226c2-fb43-773d-99d9-477aff317584-7172\\b71f56d74.output",
+  "cwd": "D:\\Dev\\tools\\maiseat",
+  "startTime": 1795968286433,
+  "endTime": 1795968292296,
+  "exitCode": 0,
+  "signal": null,
+  "pid": 23212,
+  "bytesWritten": 1872,
+  "isAgent": false,
+  "surviveReload": false,
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 180,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\Windows\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

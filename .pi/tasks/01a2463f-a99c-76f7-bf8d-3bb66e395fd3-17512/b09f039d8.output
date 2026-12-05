@@ -1,0 +1,46 @@
+
+> maiseat-desk@0.3.4 typecheck D:\Dev\tools\maiseat\extension
+> tsc --noEmit
+
+
+> maiseat-desk@0.3.4 test D:\Dev\tools\maiseat\extension
+> vitest run
+
+
+ RUN  v5.1.2 D:/Dev/tools/maiseat/extension
+
+
+ Test Files  4 passed (4)
+      Tests  47 passed (47)
+   Start at  21:33:56
+   Duration  945ms (import 45%, transform 28%, tests 15%, setup 10%, worker 2%)
+
+
+> maiseat-desk@0.3.4 zip D:\Dev\tools\maiseat\extension
+> wxt zip
+
+
+WXT 0.21.5
+[36mℹ[39m Building chrome-mv3 for production with Vite 8.4.0
+[?25l⠋ Preparing...[K⠋ [1/3] background[K⠙ [1/3] background[K⠙ [2/3] content[K⠹ [2/3] content[K⠸ [2/3] content[K⠼ [2/3] content[K⠼ [3/3] offscreen, popup[K⠴ [3/3] offscreen, popup[K⠦ [3/3] offscreen, popup[K⠧ [3/3] offscreen, popup[K⠇ [3/3] offscreen, popup[K[K[?25h[K[?25h[32m✔[39m Built extension in 926 ms
+  ├─ .output\chrome-mv3\manifest.json                 938 B    
+  ├─ .output\chrome-mv3\offscreen.html                283 B    
+  ├─ .output\chrome-mv3\popup.html                    435 B    
+  ├─ .output\chrome-mv3\background.js                 103.04 kB
+  ├─ .output\chrome-mv3\chunks\messaging-DYTbcQeC.js  92.43 kB 
+  ├─ .output\chrome-mv3\chunks\offscreen-CpJb7OOG.js  25.72 kB 
+  ├─ .output\chrome-mv3\chunks\popup-DTJBzf1q.js      225.99 kB
+  ├─ .output\chrome-mv3\content-scripts\content.js    355.35 kB
+  ├─ .output\chrome-mv3\assets\popup-CeDQbnOE.css     24.43 kB 
+  ├─ .output\chrome-mv3\content-scripts\content.css   24.31 kB 
+  ├─ .output\chrome-mv3\icon\128.png                  360 B    
+  ├─ .output\chrome-mv3\icon\16.png                   82 B     
+  ├─ .output\chrome-mv3\icon\32.png                   157 B    
+  ├─ .output\chrome-mv3\icon\48.png                   157 B    
+  └─ .output\chrome-mv3\icon\96.png                   360 B    
+Σ Total size: 854.03 kB                             
+[36mℹ[39m Zipping extension...
+[32m✔[39m Zipped extension in 244 ms
+  └─ .output\maiseat-desk-0.3.4-chrome.zip  258.32 kB
+Σ Total size: 258.32 kB                   
+[32m✔[39m Finished in 1.524 s

@@ -1,0 +1,32 @@
+{
+  "id": "b7e30dceb",
+  "name": "Verify build and tests",
+  "command": "npm run check && npx tsx scripts/verify-har.ts",
+  "description": "Full current source verification and local HAR wire-format checks",
+  "status": "failed",
+  "outputPath": ".pi\\tasks\\01a226c2-fb43-773d-99d9-477aff317584-7172\\b7e30dceb.output",
+  "cwd": "D:\\Dev\\tools\\maiseat",
+  "startTime": 1795949301357,
+  "endTime": 1795949305195,
+  "exitCode": 1,
+  "signal": null,
+  "pid": 25744,
+  "bytesWritten": 1262,
+  "isAgent": false,
+  "surviveReload": false,
+  "error": "Exited with code 1",
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 300,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\Windows\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

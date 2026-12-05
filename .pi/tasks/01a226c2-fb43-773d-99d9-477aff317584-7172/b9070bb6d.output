@@ -1,0 +1,10 @@
+BACKED_UP release
+BACKED_UP test-results
+BACKED_UP .research
+REMOVED node_modules
+REMOVED release
+REMOVED test-results
+REMOVED .research
+BACKUP C:\Users\Acer\AppData\Local\Temp\maiseat-wrong-local-app-2026-11-29
+LOCKED_COUNT 0
+ROOT .pi, .ruff_cache, extension, resources

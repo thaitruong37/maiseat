@@ -1,0 +1,31 @@
+{
+  "id": "b5113922e",
+  "name": "Prepare WXT types",
+  "command": "cd /d D:\\Dev\\tools\\maiseat\\extension && pnpm exec wxt prepare",
+  "description": "Generate WXT tsconfig and entrypoint types after creating offscreen entrypoint; no browser.",
+  "status": "completed",
+  "outputPath": ".pi\\tasks\\01a226c2-fb43-773d-99d9-477aff317584-7172\\b5113922e.output",
+  "cwd": "D:\\Dev\\tools\\maiseat",
+  "startTime": 1795966428741,
+  "endTime": 1795966430848,
+  "exitCode": 0,
+  "signal": null,
+  "pid": 27764,
+  "bytesWritten": 79,
+  "isAgent": false,
+  "surviveReload": false,
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 120,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\Windows\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "b33c6723f",
+  "name": "Maiseat production preview",
+  "command": "npm start",
+  "description": "Current production build on http://127.0.0.1:4317; no session configured, no automatic upstream mutations",
+  "status": "killed",
+  "outputPath": ".pi\\tasks\\01a226c2-fb43-773d-99d9-477aff317584-7172\\b33c6723f.output",
+  "cwd": "D:\\Dev\\tools\\maiseat",
+  "startTime": 1795950128511,
+  "endTime": 1795964764192,
+  "exitCode": 1,
+  "signal": null,
+  "pid": 28932,
+  "bytesWritten": 174,
+  "isAgent": false,
+  "surviveReload": true,
+  "reloadSurvival": {
+    "schemaVersion": "pi-background-tasks.reload-shell.v1",
+    "authority": "same-process-live-owner",
+    "hostPid": 7172,
+    "sessionId": "01a226c2-fb43-773d-99d9-477aff317584",
+    "cwdRealpath": "D:\\Dev\\tools\\maiseat",
+    "launchNonce": "98861b174950bc822896431a5f15f2a5",
+    "completionId": "b33c6723f:1",
+    "spawnedAt": 1795950128511,
+    "childPid": 28932,
+    "outputCapBytes": 20971520,
+    "leaseGeneration": 1,
+    "handoffCount": 0,
+    "windowsTreeRootPid": 28932
+  },
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\Windows\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

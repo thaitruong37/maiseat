@@ -1,0 +1,31 @@
+{
+  "id": "bf6630640",
+  "name": "Verify CTicket-style refactor",
+  "command": "cd /d D:\\Dev\\tools\\maiseat\\extension && pnpm exec wxt prepare && pnpm typecheck && pnpm test && pnpm zip",
+  "description": "WXT types, TypeScript, Node-only regression tests with mocked APIs, and production ZIP. No browser/UI/devserver/live API.",
+  "status": "completed",
+  "outputPath": ".pi\\tasks\\01a226c2-fb43-773d-99d9-477aff317584-15284\\bf6630640.output",
+  "cwd": "D:\\Dev\\tools\\maiseat",
+  "startTime": 1796137815949,
+  "endTime": 1796137855253,
+  "exitCode": 0,
+  "signal": null,
+  "pid": 20496,
+  "bytesWritten": 2289,
+  "isAgent": false,
+  "surviveReload": false,
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 300,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\Windows\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

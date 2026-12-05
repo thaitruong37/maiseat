@@ -1,0 +1,31 @@
+{
+  "id": "bb5a52716",
+  "name": "Verify final server config",
+  "command": "npm run check && npm run test:e2e",
+  "description": "Final verification after switching Vite WebSocket configuration to supported server.ws API",
+  "status": "completed",
+  "outputPath": ".pi\\tasks\\01a226c2-fb43-773d-99d9-477aff317584-7172\\bb5a52716.output",
+  "cwd": "D:\\Dev\\tools\\maiseat",
+  "startTime": 1795950043514,
+  "endTime": 1795950067119,
+  "exitCode": 0,
+  "signal": null,
+  "pid": 11664,
+  "bytesWritten": 1426,
+  "isAgent": false,
+  "surviveReload": false,
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 300,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\Windows\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

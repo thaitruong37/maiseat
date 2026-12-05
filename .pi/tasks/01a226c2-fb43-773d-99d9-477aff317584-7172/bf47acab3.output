@@ -1,0 +1,11 @@
+
+> maiseat-desk@0.1.0 dev
+> tsx server/index.ts
+
+Maiseat Desk: http://127.0.0.1:4317
+Chi nghe loopback. Khong chia se SID/HAR; khong tat app khi dang tao don.
+[2m5:37:25 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [optimizer] bundling dependencies...
+[2m5:40:11 PM[22m [36m[1m[vite][22m[39m changed tsconfig file detected: D:/Dev/tools/maiseat/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+[2m5:42:50 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx[22m
+
+[background task Windows termination: taskkill terminate reported process not found for pid 13244 (exit=128 signal=null stderr="ERROR: The process with PID 28744 (child process of PID 25208) could not be terminated.\r\nReason: This process can only be terminated forcefully (with /F option).\r\nERROR: The process with PID 25208 (child process of PID 25492) could not be terminated.\r\nReason: One or more child processes of this process were still running.\r\nERROR: The process with PID 25492 (child process of PID 20348) could not be terminated.\r\nReason: One or more child processes of this process were still running.\r\nERROR: The process with PID 20348 (child process of PID 15124) could not be terminated.\r\nReason: One or more child processes of this process were still running.\r\nERROR: The process with PID 2036 (child process of PID 13244) could not be terminated.\r\nReason: This process can only be terminated forcefully (with /F option).\r\nERROR: The process with PID 15124 (child process of PID 13244) could not be terminated.\r\nReason: One or more child processes of this process were still running.\r\nERROR: The process with PID 13244 (child process of PID 7172) could not be terminated.\r\nReason: One or more child processes of this process were still running.\r\n"); treating as an already-exited race]

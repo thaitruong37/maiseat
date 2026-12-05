@@ -1,0 +1,50 @@
+
+WXT 0.21.5
+[36mℹ[39m Generating types...
+[32m✔[39m Finished in 7.346 s
+
+> maiseat-desk@0.3.0 typecheck D:\Dev\tools\maiseat\extension
+> tsc --noEmit
+
+
+> maiseat-desk@0.3.0 test D:\Dev\tools\maiseat\extension
+> vitest run
+
+
+ RUN  v5.1.2 D:/Dev/tools/maiseat/extension
+
+
+ Test Files  2 passed (2)
+      Tests  16 passed (16)
+   Start at  22:10:47
+   Duration  4.64s (import 81%, transform 9%, setup 4%, tests 3%, worker 3%)
+
+
+> maiseat-desk@0.3.0 zip D:\Dev\tools\maiseat\extension
+> wxt zip
+
+
+WXT 0.21.5
+[36mℹ[39m Building chrome-mv3 for production with Vite 8.4.0
+[?25l⠋ Preparing...[K⠋ [1/3] background[K⠙ [1/3] background[K⠹ [1/3] background[K⠹ [2/3] content[K⠸ [2/3] content[K⠼ [2/3] content[K⠴ [2/3] content[K⠦ [2/3] content[K⠧ [2/3] content[K⠇ [2/3] content[K⠇ [3/3] offscreen, popup[K⠏ [3/3] offscreen, popup[K⠋ [3/3] offscreen, popup[K⠙ [3/3] offscreen, popup[K[K[?25h[K[?25h[32m✔[39m Built extension in 1.275 s
+  ├─ .output\chrome-mv3\manifest.json                 938 B    
+  ├─ .output\chrome-mv3\offscreen.html                283 B    
+  ├─ .output\chrome-mv3\popup.html                    435 B    
+  ├─ .output\chrome-mv3\background.js                 102.97 kB
+  ├─ .output\chrome-mv3\chunks\messaging-1rTqBuFB.js  92.29 kB 
+  ├─ .output\chrome-mv3\chunks\offscreen-Cwk4w6nf.js  25.19 kB 
+  ├─ .output\chrome-mv3\chunks\popup-C5yqopOh.js      226.08 kB
+  ├─ .output\chrome-mv3\content-scripts\content.js    356.31 kB
+  ├─ .output\chrome-mv3\assets\popup-C0uXdVM0.css     24.57 kB 
+  ├─ .output\chrome-mv3\content-scripts\content.css   24.45 kB 
+  ├─ .output\chrome-mv3\icon\128.png                  360 B    
+  ├─ .output\chrome-mv3\icon\16.png                   82 B     
+  ├─ .output\chrome-mv3\icon\32.png                   157 B    
+  ├─ .output\chrome-mv3\icon\48.png                   157 B    
+  └─ .output\chrome-mv3\icon\96.png                   360 B    
+Σ Total size: 854.64 kB                             
+[36mℹ[39m Zipping extension...
+[32m✔[39m Zipped extension in 292 ms
+  └─ .output\maiseat-desk-0.3.0-chrome.zip  258.36 kB
+Σ Total size: 258.36 kB                   
+[32m✔[39m Finished in 1.959 s

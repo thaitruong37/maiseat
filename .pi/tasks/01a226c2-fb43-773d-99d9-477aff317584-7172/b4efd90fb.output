@@ -1,0 +1,62 @@
+
+WXT 0.21.5
+[36mℹ[39m Generating types...
+[32m✔[39m Finished in 831 ms
+
+> maiseat-desk@0.2.0 typecheck D:\Dev\tools\maiseat\extension
+> tsc --noEmit
+
+
+> maiseat-desk@0.2.0 build D:\Dev\tools\maiseat\extension
+> wxt build
+
+
+WXT 0.21.5
+[36mℹ[39m Building chrome-mv3 for production with Vite 8.4.0
+[?25l⠋ Preparing...[K⠋ [1/3] background[K⠙ [1/3] background[K⠹ [1/3] background[K⠸ [1/3] background[K⠼ [1/3] background[K⠴ [1/3] background[K⠦ [1/3] background[K⠧ [1/3] background[K⠇ [1/3] background[K⠏ [1/3] background[K⠋ [1/3] background[K⠙ [1/3] background[K⠹ [1/3] background[K⠸ [1/3] background[K⠼ [1/3] background[K⠴ [1/3] background[K⠴ [2/3] content[K⠦ [2/3] content[K⠧ [2/3] content[K⠇ [2/3] content[K⠏ [2/3] content[K⠋ [2/3] content[K⠙ [2/3] content[K⠙ [3/3] offscreen, popup[K⠹ [3/3] offscreen, popup[K⠸ [3/3] offscreen, popup[K⠼ [3/3] offscreen, popup[K⠴ [3/3] offscreen, popup[K⠦ [3/3] offscreen, popup[K⠧ [3/3] offscreen, popup[K⠇ [3/3] offscreen, popup[K⠏ [3/3] offscreen, popup[K⠋ [3/3] offscreen, popup[K[K[?25h[K[?25h[32m✔[39m Built extension in 3.105 s
+  ├─ .output\chrome-mv3\manifest.json                 938 B    
+  ├─ .output\chrome-mv3\offscreen.html                282 B    
+  ├─ .output\chrome-mv3\popup.html                    434 B    
+  ├─ .output\chrome-mv3\background.js                 102.90 kB
+  ├─ .output\chrome-mv3\chunks\offscreen-CmaiSeTu.js  22.10 kB 
+  ├─ .output\chrome-mv3\chunks\popup-6qA4VJzy.js      239.97 kB
+  ├─ .output\chrome-mv3\chunks\protocol-B82h-AVU.js   94.32 kB 
+  ├─ .output\chrome-mv3\content-scripts\content.js    343.27 kB
+  ├─ .output\chrome-mv3\assets\popup-BGXRZ_vc.css     12.82 kB 
+  ├─ .output\chrome-mv3\content-scripts\content.css   12.70 kB 
+  ├─ .output\chrome-mv3\icon\128.png                  360 B    
+  ├─ .output\chrome-mv3\icon\16.png                   82 B     
+  ├─ .output\chrome-mv3\icon\32.png                   157 B    
+  ├─ .output\chrome-mv3\icon\48.png                   157 B    
+  └─ .output\chrome-mv3\icon\96.png                   360 B    
+Σ Total size: 830.85 kB                             
+[32m✔[39m Finished in 3.486 s
+
+> maiseat-desk@0.2.0 zip D:\Dev\tools\maiseat\extension
+> wxt zip
+
+
+WXT 0.21.5
+[36mℹ[39m Building chrome-mv3 for production with Vite 8.4.0
+[?25l⠋ Preparing...[K⠋ [1/3] background[K⠙ [1/3] background[K⠙ [2/3] content[K⠹ [2/3] content[K⠸ [2/3] content[K⠼ [2/3] content[K⠼ [3/3] offscreen, popup[K⠴ [3/3] offscreen, popup[K⠦ [3/3] offscreen, popup[K⠧ [3/3] offscreen, popup[K[K[?25h[K[?25h[32m✔[39m Built extension in 810 ms
+  ├─ .output\chrome-mv3\manifest.json                 938 B    
+  ├─ .output\chrome-mv3\offscreen.html                282 B    
+  ├─ .output\chrome-mv3\popup.html                    434 B    
+  ├─ .output\chrome-mv3\background.js                 102.90 kB
+  ├─ .output\chrome-mv3\chunks\offscreen-CmaiSeTu.js  22.10 kB 
+  ├─ .output\chrome-mv3\chunks\popup-6qA4VJzy.js      239.97 kB
+  ├─ .output\chrome-mv3\chunks\protocol-B82h-AVU.js   94.32 kB 
+  ├─ .output\chrome-mv3\content-scripts\content.js    343.27 kB
+  ├─ .output\chrome-mv3\assets\popup-BGXRZ_vc.css     12.82 kB 
+  ├─ .output\chrome-mv3\content-scripts\content.css   12.70 kB 
+  ├─ .output\chrome-mv3\icon\128.png                  360 B    
+  ├─ .output\chrome-mv3\icon\16.png                   82 B     
+  ├─ .output\chrome-mv3\icon\32.png                   157 B    
+  ├─ .output\chrome-mv3\icon\48.png                   157 B    
+  └─ .output\chrome-mv3\icon\96.png                   360 B    
+Σ Total size: 830.85 kB                             
+[36mℹ[39m Zipping extension...
+[32m✔[39m Zipped extension in 297 ms
+  └─ .output\maiseat-desk-0.2.0-chrome.zip  254.36 kB
+Σ Total size: 254.36 kB                   
+[32m✔[39m Finished in 1.453 s

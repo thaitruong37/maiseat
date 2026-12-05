@@ -1,0 +1,32 @@
+{
+  "id": "ba9f8a4a0",
+  "name": "Check Maiseat app",
+  "command": "npm run check",
+  "description": "TypeScript, unit/integration tests and production build",
+  "status": "failed",
+  "outputPath": ".pi\\tasks\\01a226c2-fb43-773d-99d9-477aff317584-7172\\ba9f8a4a0.output",
+  "cwd": "D:\\Dev\\tools\\maiseat",
+  "startTime": 1795948631914,
+  "endTime": 1795948643350,
+  "exitCode": 1,
+  "signal": null,
+  "pid": 10900,
+  "bytesWritten": 1427,
+  "isAgent": false,
+  "surviveReload": false,
+  "error": "Exited with code 1",
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 300,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\Windows\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "b4efd90fb",
+  "name": "Build WXT extension",
+  "command": "cd /d D:\\Dev\\tools\\maiseat\\extension && pnpm exec wxt prepare && pnpm typecheck && pnpm build && pnpm zip",
+  "description": "Compile and package Maiseat Chrome MV3 extension. No browser/dev server/test run.",
+  "status": "completed",
+  "outputPath": ".pi\\tasks\\01a226c2-fb43-773d-99d9-477aff317584-7172\\b4efd90fb.output",
+  "cwd": "D:\\Dev\\tools\\maiseat",
+  "startTime": 1795967709860,
+  "endTime": 1795967724775,
+  "exitCode": 0,
+  "signal": null,
+  "pid": 3356,
+  "bytesWritten": 4102,
+  "isAgent": false,
+  "surviveReload": false,
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 300,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\Windows\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

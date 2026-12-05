@@ -1,0 +1,31 @@
+{
+  "id": "b1de40a3d",
+  "name": "Read live Maiseat catalog",
+  "command": "npx tsx scripts/smoke-readonly.ts",
+  "description": "Only GET Maiseat clock/event/catalog; a transport guard forbids all POSTs",
+  "status": "completed",
+  "outputPath": ".pi\\tasks\\01a226c2-fb43-773d-99d9-477aff317584-7172\\b1de40a3d.output",
+  "cwd": "D:\\Dev\\tools\\maiseat",
+  "startTime": 1795949316885,
+  "endTime": 1795949319737,
+  "exitCode": 0,
+  "signal": null,
+  "pid": 29844,
+  "bytesWritten": 285,
+  "isAgent": false,
+  "surviveReload": false,
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 100,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\Windows\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

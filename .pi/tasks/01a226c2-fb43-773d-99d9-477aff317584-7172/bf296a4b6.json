@@ -1,0 +1,31 @@
+{
+  "id": "bf296a4b6",
+  "name": "Test browser workflows",
+  "command": "npm run test:e2e",
+  "description": "Synthetic-only Chromium UI flows, mobile layout and light/dark checks",
+  "status": "completed",
+  "outputPath": ".pi\\tasks\\01a226c2-fb43-773d-99d9-477aff317584-7172\\bf296a4b6.output",
+  "cwd": "D:\\Dev\\tools\\maiseat",
+  "startTime": 1795949308947,
+  "endTime": 1795949330619,
+  "exitCode": 0,
+  "signal": null,
+  "pid": 9888,
+  "bytesWritten": 701,
+  "isAgent": false,
+  "surviveReload": false,
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 300,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\Windows\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

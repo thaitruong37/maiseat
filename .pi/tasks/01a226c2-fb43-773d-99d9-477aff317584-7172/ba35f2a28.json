@@ -1,0 +1,32 @@
+{
+  "id": "ba35f2a28",
+  "name": "Install extension dependencies",
+  "command": "cd /d D:\\Dev\\tools\\maiseat\\extension && pnpm install",
+  "description": "Install WXT React TypeScript Tailwind Zod matching Ticketbox; prepare generated types. No browser or UI tests.",
+  "status": "failed",
+  "outputPath": ".pi\\tasks\\01a226c2-fb43-773d-99d9-477aff317584-7172\\ba35f2a28.output",
+  "cwd": "D:\\Dev\\tools\\maiseat",
+  "startTime": 1795966094419,
+  "endTime": 1795966128590,
+  "exitCode": 1,
+  "signal": null,
+  "pid": 30184,
+  "bytesWritten": 3218,
+  "isAgent": false,
+  "surviveReload": false,
+  "error": "Exited with code 1",
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 300,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\Windows\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

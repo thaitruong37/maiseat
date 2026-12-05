@@ -1,0 +1,31 @@
+{
+  "id": "bcd271b2a",
+  "name": "Package concise interface",
+  "command": "cd /d D:\\Dev\\tools\\maiseat\\extension && pnpm typecheck && pnpm zip",
+  "description": "Compile/package 0.3.1 after trimming descriptions only. No unit/UI/browser/API test execution.",
+  "status": "completed",
+  "outputPath": ".pi\\tasks\\01a226c2-fb43-773d-99d9-477aff317584-15284\\bcd271b2a.output",
+  "cwd": "D:\\Dev\\tools\\maiseat",
+  "startTime": 1796138631578,
+  "endTime": 1796138638757,
+  "exitCode": 0,
+  "signal": null,
+  "pid": 23364,
+  "bytesWritten": 1873,
+  "isAgent": false,
+  "surviveReload": false,
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 180,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\Windows\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

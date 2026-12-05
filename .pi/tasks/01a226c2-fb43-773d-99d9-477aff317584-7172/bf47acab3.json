@@ -1,0 +1,31 @@
+{
+  "id": "bf47acab3",
+  "name": "Maiseat local preview",
+  "command": "npm run dev",
+  "description": "Local UI on http://127.0.0.1:4317; no automatic upstream purchases",
+  "status": "killed",
+  "outputPath": ".pi\\tasks\\01a226c2-fb43-773d-99d9-477aff317584-7172\\bf47acab3.output",
+  "cwd": "D:\\Dev\\tools\\maiseat",
+  "startTime": 1795948640990,
+  "endTime": 1795950037332,
+  "exitCode": 1,
+  "signal": null,
+  "pid": 13244,
+  "bytesWritten": 1933,
+  "isAgent": false,
+  "surviveReload": false,
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 7200,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\Windows\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

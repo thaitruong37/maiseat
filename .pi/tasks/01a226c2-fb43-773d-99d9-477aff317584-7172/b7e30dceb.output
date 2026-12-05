@@ -1,0 +1,43 @@
+
+> maiseat-desk@0.1.0 check
+> npm run typecheck && npm test && npm run build
+
+
+> maiseat-desk@0.1.0 typecheck
+> tsc --noEmit
+
+
+> maiseat-desk@0.1.0 test
+> vitest run
+
+
+ RUN  v5.1.2 D:/Dev/tools/maiseat
+
+ ❯ tests/engine.test.ts (20 tests | 1 failed) 202ms
+   ❯ purchase lifecycle (20)
+     × never sends a mutation if persisting its intent fails 24ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/engine.test.ts > purchase lifecycle > never sends a mutation if persisting its intent fails
+AssertionError: expected 'error' to be 'uncertain' // Object.is equality
+
+Expected: "uncertain"
+Received: "error"
+
+ ❯ tests/engine.test.ts:130:25
+    128|     const engine = new Engine(api, journal); engine.start(config);
+    129|     const state = await settled(engine);
+    130|     expect(state.stage).toBe('uncertain'); expect(state.locked).toBe(t…
+       |                         ^
+    131|     expect(api.calls.some(c => c.path.includes('createSession'))).toBe…
+    132|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 4 passed (5)
+      Tests  1 failed | 80 passed (81)
+   Start at  17:48:24
+   Duration  855ms (import 55%, tests 36%, transform 5%, worker 4%)
+

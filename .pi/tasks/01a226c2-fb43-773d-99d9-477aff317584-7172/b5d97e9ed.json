@@ -1,0 +1,31 @@
+{
+  "id": "b5d97e9ed",
+  "name": "Install app dependencies",
+  "command": "npm install react react-dom @radix-ui/themes @phosphor-icons/react express zod && npm install -D typescript tsx vite @vitejs/plugin-react @types/react @types/react-dom @types/express @types/node vitest @playwright/test",
+  "description": "Install standalone Maiseat app and test dependencies",
+  "status": "completed",
+  "outputPath": ".pi\\tasks\\01a226c2-fb43-773d-99d9-477aff317584-7172\\b5d97e9ed.output",
+  "cwd": "D:\\Dev\\tools\\maiseat",
+  "startTime": 1795947363919,
+  "endTime": 1795947479792,
+  "exitCode": 0,
+  "signal": null,
+  "pid": 16016,
+  "bytesWritten": 286,
+  "isAgent": false,
+  "surviveReload": false,
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 300,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\Windows\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

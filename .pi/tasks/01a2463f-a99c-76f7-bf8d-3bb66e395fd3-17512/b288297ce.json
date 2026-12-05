@@ -1,0 +1,31 @@
+{
+  "id": "b288297ce",
+  "name": "Verify package Maiseat",
+  "command": "cd /d D:\\Dev\\tools\\maiseat\\extension && call pnpm typecheck && call pnpm test && call pnpm zip",
+  "description": "Typecheck, mocked Node unit tests and production ZIP build for Maiseat Desk 0.3.2; no browser or live API.",
+  "status": "completed",
+  "outputPath": ".pi\\tasks\\01a2463f-a99c-76f7-bf8d-3bb66e395fd3-17512\\b288297ce.output",
+  "cwd": "D:\\Dev\\tools\\maiseat",
+  "startTime": 1796476832619,
+  "endTime": 1796476879164,
+  "exitCode": 0,
+  "signal": null,
+  "pid": 23624,
+  "bytesWritten": 2270,
+  "isAgent": false,
+  "surviveReload": false,
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 180,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\Windows\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

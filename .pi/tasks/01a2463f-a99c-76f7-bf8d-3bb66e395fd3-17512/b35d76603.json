@@ -1,0 +1,31 @@
+{
+  "id": "b35d76603",
+  "name": "Package session reload",
+  "command": "cd /d D:\\Dev\\tools\\maiseat\\extension && call pnpm typecheck && call pnpm zip",
+  "description": "Typecheck and production build/ZIP for session reload icon in Maiseat Desk 0.3.3; no browser, UI tests or API calls.",
+  "status": "completed",
+  "outputPath": ".pi\\tasks\\01a2463f-a99c-76f7-bf8d-3bb66e395fd3-17512\\b35d76603.output",
+  "cwd": "D:\\Dev\\tools\\maiseat",
+  "startTime": 1796478968688,
+  "endTime": 1796478977268,
+  "exitCode": 0,
+  "signal": null,
+  "pid": 15352,
+  "bytesWritten": 1872,
+  "isAgent": false,
+  "surviveReload": false,
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 180,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\Windows\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

@@ -1,0 +1,48 @@
+
+> maiseat-desk@0.1.0 check
+> npm run typecheck && npm test && npm run build
+
+
+> maiseat-desk@0.1.0 typecheck
+> tsc --noEmit
+
+
+> maiseat-desk@0.1.0 test
+> vitest run
+
+
+ RUN  v5.1.2 D:/Dev/tools/maiseat
+
+
+ Test Files  5 passed (5)
+      Tests  83 passed (83)
+   Start at  18:00:46
+   Duration  806ms (import 58%, tests 33%, transform 5%, worker 3%)
+
+
+> maiseat-desk@0.1.0 build
+> tsc --noEmit && vite build
+
+[36mvite v8.4.0 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 4900 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.40 kB │ gzip:   0.28 kB
+dist/assets/index-Dw0HXvyH.css  701.56 kB │ gzip:  86.35 kB
+dist/assets/index-VnVeqO7M.js   467.76 kB │ gzip: 137.82 kB
+
+[32m✓ built in 661ms[39m
+
+> maiseat-desk@0.1.0 test:e2e
+> playwright test
+
+
+Running 4 tests using 1 worker
+
+  ok 1 [chromium] › tests\browser\app.spec.ts:29:1 › select priorities, check without reservation, reserve, confirm exactly one synthetic order (4.8s)
+  ok 2 [chromium] › tests\browser\app.spec.ts:57:1 › invalid event is an inline error and config remains untouched (1.7s)
+  ok 3 [chromium] › tests\browser\app.spec.ts:64:1 › light and dark mobile stay within the viewport and receiver tabs work (2.6s)
+  ok 4 [chromium] › tests\browser\app.spec.ts:81:1 › malformed saved config cannot crash initial rendering (2.7s)
+
+  4 passed (16.3s)

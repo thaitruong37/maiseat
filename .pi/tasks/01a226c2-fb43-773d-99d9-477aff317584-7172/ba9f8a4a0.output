@@ -1,0 +1,46 @@
+
+> maiseat-desk@0.1.0 check
+> npm run typecheck && npm test && npm run build
+
+
+> maiseat-desk@0.1.0 typecheck
+> tsc --noEmit
+
+
+> maiseat-desk@0.1.0 test
+> vitest run
+
+
+ RUN  v5.1.2 D:/Dev/tools/maiseat
+
+ ❯ tests/app.test.ts (10 tests | 1 failed) 190ms
+   ❯ local API boundary (10)
+     × rejects DNS-rebinding Host headers 18ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/app.test.ts > local API boundary > rejects DNS-rebinding Host headers
+AssertionError: expected 200 to be 403 // Object.is equality
+
+- Expected
++ Received
+
+- 403
++ 200
+
+ ❯ tests/app.test.ts:21:145
+     19|   it('rejects cross-site origins even with the token', async () => exp…
+     20|   it('rejects cross-site fetch metadata', async () => expect((await po…
+     21|   it('rejects DNS-rebinding Host headers', async () => expect((await f…
+       |                                                                                                                                                 ^
+     22|   it('rejects non-JSON requests', async () => expect((await post('star…
+     23|   it('returns typed validation errors for invalid config', async () =>…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 4 passed (5)
+      Tests  1 failed | 77 passed (78)
+   Start at  17:37:22
+   Duration  887ms (import 55%, tests 26%, transform 16%, worker 3%)
+
